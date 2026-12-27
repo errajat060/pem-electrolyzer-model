@@ -1,7 +1,7 @@
 # PEM electrolyzer model
 
 **Rajat Kumar** · M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
-[Portfolio](https://github.com/errajat060/energy-modelling-projects) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/)
+[Portfolio](https://github.com/errajat060/energy-modelling-projects) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88)
 
 [![tests](https://github.com/errajat060/pem-electrolyzer-model/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/pem-electrolyzer-model/actions/workflows/tests.yml)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/errajat060/pem-electrolyzer-model/blob/main/notebooks/pem_electrolyzer.ipynb)
