@@ -20,6 +20,8 @@ This repository answers both with small, tested models:
 
 New to the topic? Start with the [guide for new readers](docs/guide.md). It explains the code step by step.
 
+**Skills shown here:** electrochemical modelling, dynamic simulation with differential equations and PI control, parameter fitting, mixed-integer optimization, a tested Python package, MATLAB and GAMS.
+
 ## Quick start
 
 ```bash
