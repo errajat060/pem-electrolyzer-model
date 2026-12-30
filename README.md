@@ -65,16 +65,16 @@ In GAMS: `python examples/export_gams.py`, then run `gams/dispatch.gms` from the
 
 ![Load steps, solar day and wind day](docs/plant_study.svg)
 
-`simulate` follows the plant minute by minute. The input profiles are those of an earlier Simscape study.
+`simulate` follows the plant minute by minute. The solar and wind profiles are assumed, not measured.
 
-| Case | Hydrogen | Electricity | This model | Earlier study |
-|---|---|---|---|---|
-| Full load, 2,000 A | 1.04 g/s | 243 kW, 95 kW heat | 121.8 V | about 120 V, 250 kW, 100 kW heat |
-| Half load, 1,000 A | 0.52 g/s | 97 kW, 23 kW heat | 97.4 V | about 100 V, 100 kW |
-| Solar day | 12.59 kg | 624 kWh | up to 97.9 V | nearly 95 V |
-| Wind day | 11.73 kg | 508 kWh | 78 to 85 V | 76 to 83 V |
+| Case | Hydrogen | Electricity | Stack voltage |
+|---|---|---|---|
+| Full load, 2,000 A | 1.04 g/s | 243 kW, 95 kW heat | 121.8 V |
+| Half load, 1,000 A | 0.52 g/s | 97 kW, 23 kW heat | 97.4 V |
+| Solar day | 12.59 kg | 624 kWh | up to 97.9 V |
+| Wind day | 11.73 kg | 508 kWh | 78 to 85 V |
 
-The solar and wind days start cold here. The earlier study holds the stack at 80 °C.
+The solar and wind days start with a cold stack.
 
 ## Parameter study
 
@@ -115,18 +115,16 @@ The GAMS test is skipped where GAMS is not installed, which includes the automat
 
 ## Limits
 
-- **Not calibrated.** With the defaults, the cell voltage is 6 to 8 % below the reference curve used in the
-  earlier study (Espinosa-López et al., 2018, 80 °C). Fit `i0` and `alpha` to your own data before using the numbers.
+- **Not calibrated.** With the defaults, the cell voltage is 6 to 8 % below a published
+  reference curve (Espinosa-López et al., 2018, 80 °C). Fit `i0` and `alpha` to your own data before using the numbers.
 - No degradation, gas crossover or mass-transport limit. The cell model is steady state; the plant model includes warm-up.
 - The plant model simplifies the fluid side: ideal gases, well-mixed volumes, no pressure drop in pipes.
 - Energy use covers the cell only, not pumps, power electronics, drying or compression.
 
 ## Background
 
-The equations and most parameters come from an earlier Simscape study, which extended an existing model
-from MathWorks. This repository is a separate
-implementation written afterwards in plain MATLAB and Python. The plant model has the same main parts, sizes and
-controller gains, but contains no Simscape code, and its results are not those of the earlier study.
+The structure of the plant and most parameters follow the MathWorks example "PEM Electrolysis System".
+This repository is a separate implementation in plain MATLAB and Python. It contains no MathWorks code.
 
 ## References
 
