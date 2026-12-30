@@ -132,7 +132,7 @@ controller gains, but contains no Simscape code, and its results are not the the
 [docs/references.md](docs/references.md) lists the source of every equation and number, and says openly where a source
 could not be confirmed.
 
-## Use and cite
+## Use
 
 MIT license: free to use, also commercially, as long as the copyright notice stays.
-If it helps your work, please cite it with the "Cite this repository" button. Issues and pull requests are welcome.
+Issues and pull requests are welcome.
