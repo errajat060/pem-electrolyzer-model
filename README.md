@@ -135,3 +135,9 @@ could not be confirmed.
 
 MIT license: free to use, also commercially, as long as the copyright notice stays.
 Issues and pull requests are welcome.
+
+## How to cite
+
+R. Kumar, "PEM water electrolyzer model and least-cost dispatch in Python, MATLAB and GAMS," 2026. [Online]. Available: https://github.com/errajat060/pem-electrolyzer-model
+
+Author: Rajat Kumar, ORCID [0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099). You can also use the **Cite this repository** button on the right of the GitHub page.

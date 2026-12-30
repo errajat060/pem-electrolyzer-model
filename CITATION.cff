@@ -5,6 +5,7 @@ title: PEM water electrolyzer model and least-cost dispatch in Python, MATLAB an
 authors:
   - family-names: Kumar
     given-names: Rajat
+    orcid: "https://orcid.org/0009-0009-8115-8099"
     affiliation: Brandenburg University of Technology Cottbus-Senftenberg
 version: 0.1.0
 date-released: 2026-12-26
