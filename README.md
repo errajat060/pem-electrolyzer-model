@@ -1,7 +1,7 @@
 # PEM electrolyzer model
 
 **Rajat Kumar** · M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
-[Portfolio](https://github.com/errajat060/energy-modelling-projects) · [Website](https://errajat060.github.io/energy-modelling-projects/) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88) · [ORCID](https://orcid.org/0009-0009-8115-8099)
+[Website](https://errajat060.github.io/energy-modelling-projects/) · [Portfolio](https://github.com/errajat060/energy-modelling-projects) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88) · [ORCID](https://orcid.org/0009-0009-8115-8099)
 
 <a href="https://errajat060.github.io/energy-modelling-projects/#watch-pem-electrolyzer-model"><img src="https://errajat060.github.io/energy-modelling-projects/scenes/pem-electrolyzer-model.svg" width="560" alt="Moving drawing. Water flows in on the left, where oxygen forms. Protons cross the membrane. Electrons take the wire. They meet on the right and form hydrogen: 1.04 g/s at full load."></a>
 

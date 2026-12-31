@@ -10,4 +10,5 @@ authors:
 version: 0.1.0
 date-released: 2026-12-26
 license: MIT
-repository-code: https://github.com/errajat060/pem-electrolyzer-model
+repository-code: "https://github.com/errajat060/pem-electrolyzer-model"
+url: "https://errajat060.github.io/energy-modelling-projects/#pem-electrolyzer-model"
