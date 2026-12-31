@@ -5,7 +5,9 @@
 
 <a href="https://errajat060.github.io/energy-modelling-projects/#watch-pem-electrolyzer-model"><img src="https://errajat060.github.io/energy-modelling-projects/scenes/pem-electrolyzer-model.svg" width="560" alt="Moving drawing. Water flows in on the left, where oxygen forms. Protons cross the membrane. Electrons take the wire. They meet on the right and form hydrogen: 1.04 g/s at full load."></a>
 
-**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-pem-electrolyzer-model)** · [Interactive hub with all 14 projects](https://errajat060.github.io/energy-modelling-projects/hub/)
+**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-pem-electrolyzer-model)** · [Interactive hub with all projects and case studies](https://errajat060.github.io/energy-modelling-projects/hub/)
+
+**Solver check:** on 31 December 2026 I solved the hourly GAMS plan again with CPLEX, HiGHS, CBC and SCIP. The optimum was the same each time. [Check report](https://github.com/errajat060/energy-modelling-projects/blob/main/CHECKS.md)
 
 [![tests](https://github.com/errajat060/pem-electrolyzer-model/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/pem-electrolyzer-model/actions/workflows/tests.yml)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/errajat060/pem-electrolyzer-model/blob/main/notebooks/pem_electrolyzer.ipynb)
