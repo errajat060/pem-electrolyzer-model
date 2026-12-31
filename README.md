@@ -3,6 +3,10 @@
 **Rajat Kumar** · M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
 [Portfolio](https://github.com/errajat060/energy-modelling-projects) · [Website](https://errajat060.github.io/energy-modelling-projects/) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88) · [ORCID](https://orcid.org/0009-0009-8115-8099)
 
+<a href="https://errajat060.github.io/energy-modelling-projects/#watch-pem-electrolyzer-model"><img src="https://errajat060.github.io/energy-modelling-projects/scenes/pem-electrolyzer-model.svg" width="560" alt="Moving drawing. Water flows in on the left, where oxygen forms. Protons cross the membrane. Electrons take the wire. They meet on the right and form hydrogen: 1.04 g/s at full load."></a>
+
+**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-pem-electrolyzer-model)** · [Interactive hub with all 14 projects](https://errajat060.github.io/energy-modelling-projects/hub/)
+
 [![tests](https://github.com/errajat060/pem-electrolyzer-model/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/pem-electrolyzer-model/actions/workflows/tests.yml)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/errajat060/pem-electrolyzer-model/blob/main/notebooks/pem_electrolyzer.ipynb)
 [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=errajat060/pem-electrolyzer-model&file=matlab/run_plant.m)
