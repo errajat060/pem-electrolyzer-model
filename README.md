@@ -137,6 +137,11 @@ This repository is a separate implementation in plain MATLAB and Python. It cont
 [docs/references.md](docs/references.md) lists the source of every equation and number, and says openly where a source
 could not be confirmed.
 
+## Questions and thanks
+
+- **A question or a mistake?** [Open an issue](https://github.com/errajat060/pem-electrolyzer-model/issues/new) or [write to me from my website](https://errajat060.github.io/energy-modelling-projects/#write).
+- **Was it useful?** A star helps other people find it. If you use a number, a figure or code, please cite it: GitHub shows "Cite this repository" on the right.
+
 ## Use
 
 MIT license: free to use, also commercially, as long as the copyright notice stays.
