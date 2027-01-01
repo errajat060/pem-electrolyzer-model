@@ -12,6 +12,7 @@
 [![tests](https://github.com/errajat060/pem-electrolyzer-model/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/pem-electrolyzer-model/actions/workflows/tests.yml)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/errajat060/pem-electrolyzer-model/blob/main/notebooks/pem_electrolyzer.ipynb)
 [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=errajat060/pem-electrolyzer-model&file=matlab/run_plant.m)
+[![Portfolio](https://errajat060.github.io/energy-modelling-projects/badge.svg)](https://errajat060.github.io/energy-modelling-projects/)
 
 How much electricity does a PEM electrolyzer need per kilogram of hydrogen, and when should it run?
 This repository answers both with small, tested models:
