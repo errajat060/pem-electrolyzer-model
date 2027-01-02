@@ -138,6 +138,15 @@ This repository is a separate implementation in plain MATLAB and Python. It cont
 [docs/references.md](docs/references.md) lists the source of every equation and number, and says openly where a source
 could not be confirmed.
 
+<!-- related -->
+## Related projects
+
+- [Does high pressure in an AEM stack make hydrogen cheaper?](https://github.com/errajat060/high-pressure-aem-stack-design)
+- [How much power does an alkaline plant need at part load?](https://github.com/errajat060/alkaline-electrolysis-plant-balance)
+- [What does a flexible electrolyzer save on the power market?](https://github.com/errajat060/electrolyzer-day-ahead-market-2025)
+- [All my projects](https://github.com/errajat060/energy-modelling-projects)
+<!-- /related -->
+
 ## Questions and thanks
 
 - **A question or a mistake?** [Open an issue](https://github.com/errajat060/pem-electrolyzer-model/issues/new) or [write to me from my website](https://errajat060.github.io/energy-modelling-projects/#write).
